@@ -26,6 +26,8 @@
 @media(max-width:700px){.container{width:calc(100% - 34px)}.site-header{height:66px}.nav,.header-cta{display:none}.mobile-menu{display:block}.hero{padding:58px 0}.hero-grid{grid-template-columns:1fr;gap:35px}.hero h1{font-size:43px;letter-spacing:-2px}.hero-copy>p{font-size:14px}.preview{max-width:550px;width:100%;margin:auto}.tool-section,.features-section,.steps-section,.faq-section{padding:58px 0}.section-heading h2{font-size:29px}.workspace-head{padding:14px}.drop-zone{margin:12px;min-height:190px}.workspace-foot{padding:11px 13px}.data-area{padding:0 12px 14px}.data-toolbar{align-items:stretch;flex-direction:column}.search-input{width:100%}.data-actions{justify-content:flex-end}.feature-grid{grid-template-columns:1fr 1fr;gap:10px}.feature-card{padding:17px 15px}.steps-grid,.faq-layout{grid-template-columns:1fr;gap:28px}.steps-intro h2,.faq-intro h2{font-size:30px}.closing-inner{align-items:flex-start;flex-direction:column}.footer-inner{align-items:flex-start;flex-direction:column;gap:16px}.footer-links{flex-wrap:wrap;gap:15px}.trust-row{gap:12px}}
 @media(max-width:420px){.hero h1{font-size:37px}.hero-actions{gap:14px}.btn{padding:11px 13px}.feature-grid{grid-template-columns:1fr}.workspace-actions{gap:5px}.small-btn{padding:7px 8px;font-size:10px}.preview-row{font-size:8px;gap:5px}.preview-table{padding:0 10px}.preview-toolbar,.preview-top,.preview-bottom{padding-left:12px;padding-right:12px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.mobile-nav{display:none;position:absolute;top:65px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:15px 24px;gap:14px;flex-direction:column;box-shadow:0 12px 24px rgba(20,35,60,.07);z-index:21}.mobile-nav a{font-size:13px;color:#586477;font-weight:600}.mobile-nav.open{display:flex}
 </style>
 </head>
 <body>
@@ -35,6 +37,7 @@
 <nav class="nav" aria-label="Main navigation"><a href="#tool">CSV Tool</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
 <a class="header-cta" href="#tool">Open CSV tool <span>↗</span></a><button class="mobile-menu" id="mobileMenu" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
 </div></header>
+<div class="mobile-nav" id="mobileNav"><a href="#tool">CSV Tool</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
 <main id="main">
 <section class="hero"><div class="container hero-grid">
 <div class="hero-copy"><div class="eyebrow">Simple. Private. Free.</div><h1>Work with CSV files.<br><span>Without the hassle.</span></h1><p>A straightforward CSV viewer and editor. Open spreadsheets in your browser, find the data you need, make changes and export your file — all in one place.</p><div class="hero-actions"><a class="btn btn-primary" href="#tool">Open CSV tool <span>→</span></a><a class="hero-link" href="#how">See how it works ↓</a></div><div class="trust-row"><span>No sign-up</span><span>No server upload</span><span>Free to use</span></div></div>
