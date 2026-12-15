@@ -1,9 +1,9 @@
-# CSV Viewer & Editor
+# CSV Desk — Free Online CSV Viewer & Editor
 
-A lightweight, browser-based tool for opening and editing CSV, TSV and TXT files. Files are processed locally in your browser; no account, server upload or build step is required.
+A lightweight browser-based tool for opening and editing CSV, TSV and TXT files. No account, server upload, database or build step is required.
 
 ## Features
-- Open CSV, TSV and TXT files using file picker or drag and drop
+- Open CSV, TSV and TXT files using the file picker or drag and drop
 - Detect common delimiters
 - Search across all columns
 - Sort columns
@@ -11,16 +11,17 @@ A lightweight, browser-based tool for opening and editing CSV, TSV and TXT files
 - Undo recent edits
 - Export updated data as CSV or JSON
 - Responsive desktop and mobile layout
+- Files are processed locally in your browser
 
 ## Run locally
-Open `index.html` in a modern browser.
+Open `index.html` in a modern browser. The current interface, styles and application logic are bundled in `index.html` so the hosted page has no external runtime dependencies.
 
 ## Deploy
-This repository uses the GitHub Actions workflow in `.github/workflows/static.yml`. Push changes to `main` or run the workflow manually from the Actions tab. The workflow publishes the repository root to GitHub Pages.
+The repository uses `.github/workflows/static.yml`. Every push to `main` automatically publishes the repository root to GitHub Pages. You can also run the workflow manually from the Actions tab.
 
-## SEO files
+## Search engine files
 - `robots.txt` allows search crawlers and points to the sitemap.
 - `sitemap.xml` lists the public GitHub Pages URL.
 
 ## Privacy
-The selected file is read and processed in your browser. Its contents are not uploaded to a backend.
+The selected file is read and processed in the browser. Its contents are not uploaded to a backend.
