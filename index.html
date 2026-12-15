@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#111827">
+  <meta name="description" content="A free online CSV viewer and editor. Open, search, sort, edit and export CSV files in your browser.">
+  <title>CSV Viewer & Editor</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./">
+      <span class="brand-mark">CSV</span>
+      <span>Viewer <span class="brand-light">& Editor</span></span>
+    </a>
+    <div class="top-actions">
+      <span class="privacy-label"><span class="privacy-dot"></span> Files stay on your device</span>
+      <button class="button button-outline" id="clear-btn" type="button" disabled>Close file</button>
+    </div>
+  </header>
+
+  <main class="page">
+    <section class="hero" id="hero">
+      <div class="eyebrow">FREE ONLINE CSV TOOL</div>
+      <h1>View and edit CSV files <span>with ease.</span></h1>
+      <p>Open your CSV or TSV file, make changes, search your data and download the result. Everything happens locally in your browser.</p>
+      <div class="upload-card" id="drop-zone">
+        <div class="upload-icon">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7 9m5-5 5 5M4 16.5v2A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5v-2"/></svg>
+        </div>
+        <h2>Drop your file here</h2>
+        <p>or select a file from your device</p>
+        <button class="button button-primary" id="browse-btn" type="button">Choose CSV file</button>
+        <div class="file-types">Supports .csv, .tsv and .txt files</div>
+        <input id="file-input" type="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values,text/plain" hidden>
+      </div>
+      <div class="feature-row">
+        <div><span class="feature-check">✓</span> No upload required</div>
+        <div><span class="feature-check">✓</span> Edit cells directly</div>
+        <div><span class="feature-check">✓</span> Export CSV or JSON</div>
+      </div>
+    </section>
+
+    <section class="workspace" id="workspace" hidden>
+      <div class="workspace-heading">
+        <div class="file-heading">
+          <div class="file-icon">CSV</div>
+          <div>
+            <h1 id="file-name">Your file</h1>
+            <p id="file-meta">0 rows · 0 columns</p>
+          </div>
+        </div>
+        <div class="toolbar-actions">
+          <button class="button button-outline" id="undo-btn" type="button" disabled>Undo changes</button>
+          <div class="export-wrap">
+            <button class="button button-primary" id="export-btn" type="button">Export <span class="chevron">▾</span></button>
+            <div class="export-menu" id="export-menu" hidden>
+              <button type="button" data-export="csv">Download CSV</button>
+              <button type="button" data-export="json">Download JSON</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="data-toolbar">
+        <label class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 5 5"/></svg>
+          <input id="search-input" type="search" placeholder="Search in all columns..." autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <div class="data-count" id="row-count">0 rows</div>
+      </div>
+
+      <div class="notice" id="notice" hidden></div>
+      <div class="table-shell">
+        <div class="table-scroll" id="table-scroll">
+          <table id="data-table">
+            <thead id="table-head"></thead>
+            <tbody id="table-body"></tbody>
+          </table>
+        </div>
+        <div class="empty-results" id="empty-results" hidden>No matching rows found.</div>
+      </div>
+      <div class="table-footer">
+        <span>Click any cell to edit it</span>
+        <span id="edit-status">No unsaved changes</span>
+      </div>
+    </section>
+
+    <section class="below-content" id="below-content">
+      <h2>A simple way to work with CSV data</h2>
+      <div class="info-grid">
+        <article><div class="info-number">01</div><h3>Open a file</h3><p>Choose a CSV, TSV or text file from your computer, or drag it into the upload area.</p></article>
+        <article><div class="info-number">02</div><h3>Work with your data</h3><p>Search across columns, sort by a column and click a cell to edit its value.</p></article>
+        <article><div class="info-number">03</div><h3>Export your result</h3><p>Download the updated data as a CSV or JSON file whenever you are ready.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>CSV Viewer & Editor</span>
+    <span>Your files are processed locally in your browser.</span>
+  </footer>
+</body>
+</html>
