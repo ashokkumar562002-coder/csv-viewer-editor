@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ashokkumar562002-coder.github.io/csv-viewer-editor/sitemap.xml
