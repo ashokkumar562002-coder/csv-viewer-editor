@@ -98,6 +98,64 @@ td[contenteditable=true]{background:#fffdf3;outline-color:#888}
 @media(max-width:700px){.mobile-nav{border-color:#e5e5e5;box-shadow:0 8px 16px rgba(0,0,0,.06)}}
 
 </style>
+
+<style>
+:root{--ink:#171717!important;--muted:#707070!important;--line:#dededb!important;--paper:#fff!important;--wash:#f7f7f5!important;--blue:#111!important;--blue-dark:#333!important;--green:#111!important;--shadow:none!important}
+body{background:#f7f7f5!important;color:#171717!important;font-family:Inter,Arial,sans-serif!important}
+.site-header,.hero{background:#f7f7f5!important}
+.site-header{height:78px!important;border-color:#dededb!important}
+.brand-icon{background:#111!important;border-radius:3px!important}
+.header-cta,.btn-primary{background:#111!important;color:#fff!important;border:1px solid #111!important;border-radius:2px!important}
+.header-cta:hover,.btn-primary:hover{background:#333!important;transform:none!important}
+.btn-secondary,.small-btn{border-radius:2px!important}
+.hero{padding:91px 0 85px!important}
+.hero-grid{gap:72px!important}
+.hero h1{font-size:clamp(48px,5.6vw,72px)!important;line-height:1.01!important;letter-spacing:-4.4px!important;font-weight:650!important}
+.hero h1 span{color:#858585!important;font-weight:500!important}
+.hero-copy>p{font-size:15px!important;line-height:1.85!important;color:#666!important}
+.eyebrow{color:#686868!important;letter-spacing:1.5px!important}
+.eyebrow:before{background:#111!important}
+.trust-row{border-top:1px solid #dededb!important;padding-top:17px!important}
+.trust-row span:before{content:"—"!important;color:#111!important}
+.preview{border:1px solid #d6d6d2!important;border-radius:2px!important;box-shadow:12px 12px 0 #e9e9e5!important;transform:none!important}
+.preview-label,.status,.status.pending{border-radius:0!important;background:#efefec!important;color:#222!important}
+.preview-toolbar,.preview-bottom{color:#777!important}
+.tool-section{padding:93px 0 100px!important;background:#fff!important}
+.section-heading{text-align:left!important;max-width:690px!important;margin:0 0 32px!important}
+.section-heading .eyebrow{justify-content:flex-start!important}
+.section-heading h2{font-size:clamp(31px,3.2vw,42px)!important;letter-spacing:-1.8px!important;font-weight:650!important}
+.section-heading p{color:#777!important}
+.workspace{border:1px solid #d8d8d4!important;border-radius:2px!important;box-shadow:0 10px 30px rgba(0,0,0,.035)!important}
+.workspace-symbol,.upload-icon,.feature-icon{background:#111!important;color:#fff!important;border-radius:0!important}
+.drop-zone{background:#fafaf8!important;border:1px dashed #bcbcb7!important;border-radius:0!important}
+.drop-zone.drag{border-color:#111!important;background:#f1f1ee!important}
+.browse-link{color:#111!important}
+.search-input{border-radius:2px!important}
+.search-input:focus{border-color:#111!important;box-shadow:0 0 0 2px #eee!important}
+th{background:#f1f1ee!important;color:#555!important}
+td{color:#333!important}
+tbody tr:hover{background:#fafaf8!important}
+.features-section,.faq-section{background:#f7f7f5!important}
+.features-section{padding:91px 0!important}
+.feature-grid{gap:0!important;border-top:1px solid #dcdcd8!important;border-left:1px solid #dcdcd8!important}
+.feature-card{background:transparent!important;border:0!important;border-right:1px solid #dcdcd8!important;border-bottom:1px solid #dcdcd8!important;border-radius:0!important;box-shadow:none!important;padding:27px 25px!important;min-height:170px}
+.feature-card p,.steps-intro p,.faq-intro p,.step p,.faq-list details p{color:#777!important}
+.steps-section{padding:92px 0!important}
+.steps-grid{gap:100px!important}
+.steps-intro h2,.faq-intro h2{font-weight:650!important;letter-spacing:-1.8px!important}
+.step-no,.faq-list summary:after{color:#111!important}
+.faq-section{padding:90px 0!important}
+.faq-list details{border-color:#d9d9d5!important}
+.closing,.site-footer{background:#111!important}
+.closing .eyebrow{color:#aaa!important}
+.closing .eyebrow:before{background:#fff!important}
+.closing p{color:#aaa!important}
+.btn-light{background:#fff!important;color:#111!important;border:1px solid #fff!important;border-radius:2px!important}
+.site-footer{border-top:1px solid #333!important}
+.toast{background:#111!important;border-radius:0!important}
+@media(max-width:700px){.hero{padding:60px 0 58px!important}.hero-grid{gap:38px!important}.hero h1{font-size:47px!important;letter-spacing:-2.8px!important}.preview{box-shadow:7px 7px 0 #e9e9e5!important}.tool-section,.features-section,.steps-section,.faq-section{padding:62px 0!important}.section-heading{text-align:left!important}.feature-grid{gap:0!important}.feature-card{padding:19px 15px!important;min-height:160px}.steps-grid{gap:30px!important}}
+@media(max-width:420px){.hero h1{font-size:39px!important}.feature-grid{grid-template-columns:1fr!important}}
+</style>
 </head>
 <body>
 <a href="#main" style="position:absolute;left:-9999px;top:auto">Skip to content</a>
@@ -109,7 +167,7 @@ td[contenteditable=true]{background:#fffdf3;outline-color:#888}
 <div class="mobile-nav" id="mobileNav"><a href="#tool">CSV Tool</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
 <main id="main">
 <section class="hero"><div class="container hero-grid">
-<div class="hero-copy"><div class="eyebrow">Simple. Private. Free.</div><h1>Work with CSV files.<br><span>Without the hassle.</span></h1><p>A straightforward CSV viewer and editor. Open spreadsheets in your browser, find the data you need, make changes and export your file — all in one place.</p><div class="hero-actions"><a class="btn btn-primary" href="#tool">Open CSV tool <span>→</span></a><a class="hero-link" href="#how">See how it works ↓</a></div><div class="trust-row"><span>No sign-up</span><span>No server upload</span><span>Free to use</span></div></div>
+<div class="hero-copy"><div class="eyebrow">Simple. Private. Free.</div><h1>A better way to<br><span>work with CSV data.</span></h1><p>Open a file. Find what matters. Make your changes. A focused workspace for viewing, editing and exporting tabular data — right in your browser.</p><div class="hero-actions"><a class="btn btn-primary" href="#tool">Open CSV tool <span>→</span></a><a class="hero-link" href="#how">See how it works ↓</a></div><div class="trust-row"><span>No sign-up</span><span>No server upload</span><span>Free to use</span></div></div>
 <div class="preview" aria-label="Preview of a spreadsheet"><div class="preview-top"><div class="dots"><i></i><i></i><i></i></div><span>customer-data.csv</span><span class="preview-label">CSV FILE</span></div><div class="preview-toolbar"><span>⌕ &nbsp; Search rows...</span><span>Export ↓</span></div><div class="preview-table"><div class="preview-row head"><span>#</span><span>Name</span><span>Company</span><span>Status</span></div><div class="preview-row"><span>01</span><span>Olivia Martin</span><span>Northstar</span><span class="status">Active</span></div><div class="preview-row"><span>02</span><span>Noah Williams</span><span>Brightline</span><span class="status">Active</span></div><div class="preview-row"><span>03</span><span>Emma Johnson</span><span>Evergreen</span><span class="status pending">Pending</span></div><div class="preview-row"><span>04</span><span>Liam Brown</span><span>Studio 24</span><span class="status">Active</span></div></div><div class="preview-bottom"><span>● &nbsp; Changes saved locally</span><span>4 rows · 4 columns</span></div></div>
 </div></section>
 <section class="tool-section" id="tool"><div class="container"><div class="section-heading"><div class="eyebrow">The CSV workspace</div><h2>Your data, ready to work with.</h2><p>Drop in a file or choose one from your device to get started.</p></div>
@@ -117,7 +175,7 @@ td[contenteditable=true]{background:#fffdf3;outline-color:#888}
 <div class="drop-zone" id="dropZone" tabindex="0" role="button" aria-label="Choose or drop a CSV, TSV or TXT file"><div class="upload-icon">↑</div><strong>Drag and drop your file here</strong><p>or <label class="browse-link" for="fileInput">browse files</label> from your device</p><small>Supports CSV, TSV and TXT · Your file stays on this device</small><input id="fileInput" type="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values,text/plain" hidden></div>
 <div class="data-area" id="dataArea" hidden><div class="data-toolbar"><input class="search-input" id="searchInput" type="search" placeholder="Search all columns..." aria-label="Search table"><div class="data-actions"><button class="small-btn" id="undoBtn" type="button" disabled>↶ Undo</button><button class="small-btn" id="exportCsvBtn" type="button">Export CSV ↓</button><button class="small-btn" id="exportJsonBtn" type="button">Export JSON ↓</button></div></div><div class="table-meta"><span id="tableCount">0 rows</span><span>Tip: double-click a cell to edit it</span></div><div class="table-scroll"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div><div class="table-bottom"><span id="editStatus">Ready</span><span id="visibleCount"></span></div></div>
 <div class="workspace-foot"><span><i class="privacy-dot"></i> Files are processed locally in your browser.</span><span>CSV · TSV · TXT</span></div></div><p style="color:#8791a0;font-size:10px;line-height:1.7;margin:13px 2px 0">This tool does not send your file to a server. Keep a copy of your original file before making important changes.</p></div></section>
-<section class="features-section" id="features"><div class="container"><div class="section-heading"><div class="eyebrow">Built for everyday data tasks</div><h2>Everything you need. Nothing you don't.</h2><p>Get useful work done without installing software or learning a complicated interface.</p></div><div class="feature-grid">
+<section class="features-section" id="features"><div class="container"><div class="section-heading"><div class="eyebrow">Built for everyday data tasks</div><h2>The essentials, thoughtfully organised.</h2><p>Get useful work done without installing software or learning a complicated interface.</p></div><div class="feature-grid">
 <article class="feature-card"><div class="feature-icon">▤</div><h3>Open files instantly</h3><p>Load CSV, TSV and TXT files directly from your device. Drag and drop makes getting started easier.</p></article>
 <article class="feature-card"><div class="feature-icon">⌕</div><h3>Find data faster</h3><p>Search across every column and sort data to bring the rows you need into view.</p></article>
 <article class="feature-card"><div class="feature-icon">✎</div><h3>Edit in your browser</h3><p>Update cell values right inside the table. Undo recent edits whenever you need to step back.</p></article>
@@ -125,7 +183,7 @@ td[contenteditable=true]{background:#fffdf3;outline-color:#888}
 <article class="feature-card"><div class="feature-icon">◈</div><h3>Private by design</h3><p>Your data is processed in your browser. The tool does not upload files to a server.</p></article>
 <article class="feature-card"><div class="feature-icon">▣</div><h3>Works across devices</h3><p>A responsive workspace that adapts to desktop, tablet and mobile screens.</p></article>
 </div></div></section>
-<section class="steps-section" id="how"><div class="container steps-grid"><div class="steps-intro"><div class="eyebrow">How it works</div><h2>From file to finished in three simple steps.</h2><p>No account, installation or complicated setup. Just open your file and get to work.</p><a class="btn btn-primary" href="#tool">Try it for free →</a></div><div class="steps-list"><article class="step"><span class="step-no">01</span><div><h3>Choose your file</h3><p>Drop a CSV, TSV or TXT file into the workspace, or browse your device to select it.</p></div></article><article class="step"><span class="step-no">02</span><div><h3>View, search and edit</h3><p>Explore your rows, sort columns, search for values and edit cells directly in the table.</p></div></article><article class="step"><span class="step-no">03</span><div><h3>Export when you're done</h3><p>Download your updated data as a CSV or JSON file and continue working wherever you need.</p></div></article></div></div></section>
+<section class="steps-section" id="how"><div class="container steps-grid"><div class="steps-intro"><div class="eyebrow">How it works</div><h2>A simple workflow, from start to finish.</h2><p>No account, installation or complicated setup. Just open your file and get to work.</p><a class="btn btn-primary" href="#tool">Try it for free →</a></div><div class="steps-list"><article class="step"><span class="step-no">01</span><div><h3>Choose your file</h3><p>Drop a CSV, TSV or TXT file into the workspace, or browse your device to select it.</p></div></article><article class="step"><span class="step-no">02</span><div><h3>View, search and edit</h3><p>Explore your rows, sort columns, search for values and edit cells directly in the table.</p></div></article><article class="step"><span class="step-no">03</span><div><h3>Export when you're done</h3><p>Download your updated data as a CSV or JSON file and continue working wherever you need.</p></div></article></div></div></section>
 <section class="faq-section" id="faq"><div class="container faq-layout"><div class="faq-intro"><div class="eyebrow">Good to know</div><h2>Frequently asked questions.</h2><p>Quick answers about using the CSV viewer and editor.</p></div><div class="faq-list">
 <details><summary>Is this CSV viewer free to use?</summary><p>Yes. You can open, view, search, sort, edit and export files for free. No account or subscription is required.</p></details>
 <details><summary>Are my CSV files uploaded anywhere?</summary><p>No. File processing happens in your browser. The contents of your selected file are not sent to a server.</p></details>
