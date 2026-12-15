@@ -3,11 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 <title>Free Online CSV Viewer &amp; Editor | View, Search, Edit and Export CSV</title>
 <meta name="description" content="Open CSV files online for free. View, search, sort and edit spreadsheet data, then export as CSV or JSON. Private browser-based processing with no upload or sign-up.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://ashokkumar562002-coder.github.io/csv-viewer-editor/">
-<meta name="theme-color" content="#f7f8fa">
+<meta name="theme-color" content="#ffffff">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Free Online CSV Viewer &amp; Editor">
 <meta property="og:description" content="View, search, sort, edit and export CSV files directly in your browser.">
@@ -15,7 +19,7 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Free Online CSV Viewer &amp; Editor">
 <meta name="twitter:description" content="A fast, private and free online CSV viewer and editor.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%232b6de9'/%3E%3Cpath d='M9 11h22v4H9zm0 7h22v4H9zm0 7h15v4H9z' fill='white'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23111111'/%3E%3Cpath d='M9 11h22v4H9zm0 7h22v4H9zm0 7h15v4H9z' fill='white'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"CSV Viewer & Editor","url":"https://ashokkumar562002-coder.github.io/csv-viewer-editor/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","description":"A free browser-based CSV viewer and editor for searching, sorting, editing and exporting tabular data.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Open CSV, TSV and TXT files","Search and sort tabular data","Edit cells in the browser","Export CSV and JSON","Local browser processing"]}
 </script>
@@ -28,6 +32,71 @@
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 .mobile-nav{display:none;position:absolute;top:65px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:15px 24px;gap:14px;flex-direction:column;box-shadow:0 12px 24px rgba(20,35,60,.07);z-index:21}.mobile-nav a{font-size:13px;color:#586477;font-weight:600}.mobile-nav.open{display:flex}
+
+/* Minimal black-and-white visual system */
+:root{--ink:#111;--muted:#666;--line:#e5e5e5;--paper:#fff;--wash:#fff;--blue:#111;--blue-dark:#333;--green:#111;--shadow:none;color-scheme:light}
+body{font-family:"Inter",Arial,sans-serif;background:#fff;color:#111;-webkit-font-smoothing:antialiased}
+.site-header{background:#fff;border-bottom:1px solid #e5e5e5}
+.brand-icon{background:#111;border-radius:5px}
+.brand-name span{color:#777}
+.nav{color:#555}
+.nav a:hover,.footer-links a:hover,.hero-link:hover{color:#111;text-decoration:underline;text-underline-offset:4px}
+.header-cta,.btn-primary,.btn-light{background:#111;color:#fff;border:1px solid #111;border-radius:4px;box-shadow:none}
+.header-cta:hover,.btn-primary:hover,.btn-light:hover{background:#333;color:#fff;border-color:#333;transform:none}
+.btn-secondary{background:#fff;color:#111;border:1px solid #bbb;border-radius:4px}
+.btn-secondary:hover{background:#f5f5f5;border-color:#111}
+.btn{border-radius:4px;font-weight:600;transition:background .15s ease,color .15s ease}
+.mobile-menu{border-radius:4px;color:#111}
+.mobile-nav{background:#fff}
+.hero{background:#fff;border-bottom:1px solid #e5e5e5}
+.eyebrow{color:#555;letter-spacing:1px}
+.eyebrow:before{background:#111}
+.hero h1{font-weight:700;letter-spacing:-2px}
+.hero h1 span{color:#111}
+.hero-copy>p,.section-heading p{color:#666}
+.hero-link{color:#333}
+.trust-row{color:#666}
+.trust-row span:before{color:#111}
+.preview{border:1px solid #ddd;border-radius:5px;box-shadow:none;transform:none}
+.preview-top{color:#555}
+.preview-label{background:#f1f1f1;color:#111;border-radius:3px}
+.preview-row{color:#444}
+.preview-row.head{color:#666}
+.status,.status.pending{background:#f1f1f1;color:#222;border-radius:3px}
+.preview-bottom{background:#fafafa;color:#666}
+.workspace{border-radius:5px;box-shadow:none;border-color:#ddd}
+.workspace-symbol,.upload-icon,.feature-icon{background:#f1f1f1;color:#111;border-radius:4px}
+.workspace-head{border-color:#e5e5e5}
+.small-btn{background:#fff;color:#111;border:1px solid #bbb;border-radius:4px}
+.small-btn:hover{background:#f3f3f3;border-color:#111}
+.small-btn:disabled{opacity:.4}
+.drop-zone{background:#fff;border:1px dashed #aaa;border-radius:4px}
+.drop-zone.drag{border-color:#111;background:#f8f8f8}
+.browse-link{color:#111}
+.search-input{border-radius:4px;color:#111}
+.search-input:focus{border-color:#111;box-shadow:0 0 0 2px #eee}
+th{background:#f5f5f5;color:#444}
+td{color:#333}
+tbody tr:hover{background:#fafafa}
+td[contenteditable=true]{background:#fffdf3;outline-color:#888}
+.feature-card{border-radius:4px;box-shadow:none}
+.feature-card h3{font-weight:650}
+.steps-list,.step,.faq-list details{border-color:#e5e5e5}
+.step-no{color:#111}
+.faq-list summary:after{color:#111}
+.closing{background:#111;color:#fff}
+.closing .eyebrow{color:#ccc}
+.closing .eyebrow:before{background:#fff}
+.closing p{color:#ccc}
+.btn-light{background:#fff;color:#111;border-color:#fff}
+.btn-light:hover{background:#eee;color:#111;border-color:#eee}
+.site-footer{background:#111;color:#ccc}
+.footer-brand{color:#fff}
+.footer-links a{color:#ccc}
+.copyright{color:#999}
+.toast{background:#111;border-radius:4px;box-shadow:none}
+@media(max-width:700px){.mobile-nav{border-color:#e5e5e5;box-shadow:0 8px 16px rgba(0,0,0,.06)}}
+
 </style>
 </head>
 <body>
