@@ -1,36 +1,26 @@
 # CSV Viewer & Editor
 
-A browser-based CSV and TSV viewer/editor. No server, database, account or build process is required.
-
-## Files
-
-- `index.html` — page structure
-- `styles.css` — responsive layout and table styling
-- `app.js` — file parsing, editing, search, sorting, undo and exports
-
-## Run locally
-
-Open `index.html` in a modern browser.
-
-## Publish with GitHub Pages
-
-1. Create a new GitHub repository.
-2. Upload `index.html`, `styles.css`, `app.js` and `README.md` to the repository root.
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then save.
-6. Wait for GitHub Pages to publish the site.
+A lightweight, browser-based tool for opening and editing CSV, TSV and TXT files. Files are processed locally in your browser; no account, server upload or build step is required.
 
 ## Features
-
-- Open CSV, TSV and TXT files
-- Drag and drop file support
-- Detect common separators
+- Open CSV, TSV and TXT files using file picker or drag and drop
+- Detect common delimiters
 - Search across all columns
 - Sort columns
-- Edit cells directly
+- Edit cells directly in the table
 - Undo recent edits
-- Export the visible rows to CSV or JSON
-- Responsive layout for desktop and mobile
+- Export updated data as CSV or JSON
+- Responsive desktop and mobile layout
 
-All file processing takes place in the browser. Files are not sent to a server.
+## Run locally
+Open `index.html` in a modern browser.
+
+## Deploy
+This repository uses the GitHub Actions workflow in `.github/workflows/static.yml`. Push changes to `main` or run the workflow manually from the Actions tab. The workflow publishes the repository root to GitHub Pages.
+
+## SEO files
+- `robots.txt` allows search crawlers and points to the sitemap.
+- `sitemap.xml` lists the public GitHub Pages URL.
+
+## Privacy
+The selected file is read and processed in your browser. Its contents are not uploaded to a backend.
