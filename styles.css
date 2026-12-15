@@ -689,3 +689,24 @@ td.edited .cell-input {
     font-size: 9px;
   }
 }
+
+
+/* Supporting content and footer */
+.faq-section{padding:68px 0 76px;background:#fff;border-top:1px solid var(--line)}
+.faq-inner{width:min(820px,88%);margin:0 auto}
+.faq-inner h2{margin:10px 0 28px;font-size:clamp(28px,4vw,38px);letter-spacing:-1.2px}
+.faq-inner details{border-bottom:1px solid var(--line);padding:18px 0}
+.faq-inner summary{cursor:pointer;font-weight:650;list-style:none;display:flex;justify-content:space-between;gap:18px}
+.faq-inner summary::-webkit-details-marker{display:none}
+.faq-inner summary:after{content:"+";color:var(--green);font-size:20px;line-height:1}
+.faq-inner details[open] summary:after{content:"−"}
+.faq-inner details p{color:var(--muted);line-height:1.75;margin:12px 0 0;font-size:14px}
+.site-footer{background:#172033;color:#fff;padding:42px 0 30px}
+.footer-inner{width:min(1160px,88%);margin:0 auto}
+.footer-brand{font-size:19px;font-weight:750;color:#fff;text-decoration:none}
+.footer-inner p{max-width:520px;color:#c3cad5;line-height:1.7;font-size:14px}
+.footer-links{display:flex;gap:24px;flex-wrap:wrap;margin:22px 0}
+.footer-links a{color:#e1e6ee;text-decoration:none;font-size:13px}
+.footer-links a:hover{text-decoration:underline}
+.footer-inner small{display:block;border-top:1px solid rgba(255,255,255,.15);padding-top:18px;color:#aeb8c7;font-size:12px}
+@media(max-width:600px){.faq-section{padding:50px 0}.footer-inner{width:88%}.footer-links{gap:16px}}
