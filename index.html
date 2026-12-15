@@ -4,7 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#111827">
-  <meta name="description" content="A free online CSV viewer and editor. Open, search, sort, edit and export CSV files in your browser.">
+  <meta name="description" content="Open, view, search, sort and edit CSV files online for free. Export your data as CSV or JSON. Files stay in your browser — no account or upload required.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://ashokkumar562002-coder.github.io/csv-viewer-editor/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Free Online CSV Viewer & Editor">
+  <meta property="og:description" content="View, search, sort, edit and export CSV files directly in your browser.">
+  <meta property="og:url" content="https://ashokkumar562002-coder.github.io/csv-viewer-editor/">
+  <meta name="twitter:card" content="summary">
   <title>CSV Viewer & Editor</title>
   <link rel="stylesheet" href="styles.css">
   <script src="app.js" defer></script>
@@ -97,11 +104,32 @@
         <article><div class="info-number">03</div><h3>Export your result</h3><p>Download the updated data as a CSV or JSON file whenever you are ready.</p></article>
       </div>
     </section>
+  
+    <section class="faq-section" id="faq">
+      <div class="faq-inner">
+        <div class="eyebrow">HELP & INFORMATION</div>
+        <h2>Frequently asked questions</h2>
+        <details><summary>Is this CSV editor free?</summary><p>Yes. You can open, search, sort, edit and export your files without creating an account.</p></details>
+        <details><summary>Are my files uploaded to a server?</summary><p>No. Your selected file is processed locally in your browser and is not sent to a server.</p></details>
+        <details><summary>Which file formats are supported?</summary><p>The tool supports CSV, TSV and TXT files using common delimiters.</p></details>
+        <details><summary>Can I download my edited data?</summary><p>Yes. Export your updated data as a CSV or JSON file after making changes.</p></details>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
     <span>CSV Viewer & Editor</span>
     <span>Your files are processed locally in your browser.</span>
   </footer>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <a class="footer-brand" href="./">CSV Viewer &amp; Editor</a>
+      <p>A simple way to view and edit CSV files online. Your data stays in your browser.</p>
+      <div class="footer-links"><a href="#hero">Home</a><a href="#faq">FAQ</a><a href="https://github.com/ashokkumar562002-coder/csv-viewer-editor" target="_blank" rel="noopener noreferrer">Source code</a></div>
+      <small>© <span id="footer-year"></span> CSV Viewer &amp; Editor</small>
+    </div>
+  </footer>
+  <script>document.getElementById("footer-year").textContent = new Date().getFullYear();</script>
 </body>
 </html>
