@@ -3,15 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
 <title>Free Online CSV Viewer &amp; Editor – Open, Search &amp; Edit CSV Files</title>
 <meta name="description" content="Use this free online CSV viewer and editor to open, search, sort and edit CSV files in your browser. Export updated data as CSV or JSON. No upload or sign-up.">
 <meta name="robots" content="index,follow,max-image-preview:large">
 <link rel="canonical" href="https://ashokkumar562002-coder.github.io/csv-viewer-editor/">
-<meta name="theme-color" content="#ffffff">
+<meta name="theme-color" content="#f4f5f1">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CSV Desk">
 <meta property="og:locale" content="en_US">
@@ -21,216 +18,260 @@
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Free Online CSV Viewer &amp; Editor">
 <meta name="twitter:description" content="A fast, private and free online CSV viewer and editor.">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23111111'/%3E%3Cpath d='M9 11h22v4H9zm0 7h22v4H9zm0 7h15v4H9z' fill='white'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%231b574a'/%3E%3Cpath d='M9 11h22v4H9zm0 7h22v4H9zm0 7h15v4H9z' fill='white'/%3E%3C/svg%3E">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebApplication","name":"CSV Desk – Free Online CSV Viewer & Editor","url":"https://ashokkumar562002-coder.github.io/csv-viewer-editor/","applicationCategory":"UtilitiesApplication","operatingSystem":"Any","browserRequirements":"Requires a modern web browser with JavaScript enabled.","inLanguage":"en","isAccessibleForFree":true,"description":"A free online CSV viewer and editor for opening, searching, sorting, editing and exporting CSV, TSV and TXT data directly in a web browser.","keywords":"free online CSV viewer, CSV editor, view CSV online, edit CSV online, CSV file viewer, CSV to JSON","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"featureList":["Open CSV, TSV and TXT files","Search across table columns","Sort rows by column","Edit individual cells in the browser","Undo recent cell edits","Export updated data as CSV or JSON","Process files locally in the browser"]}
 </script>
 <style>
-:root{color-scheme:light;--ink:#172033;--muted:#687386;--line:#e6eaf0;--paper:#fff;--wash:#f7f8fa;--blue:#245bd6;--blue-dark:#1949b5;--green:#23845b;--shadow:0 18px 55px rgba(20,35,60,.08)}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--wash);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button,input{font:inherit}button{cursor:pointer}.container{width:min(1160px,calc(100% - 48px));margin:auto}.site-header{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;position:sticky;top:0;z-index:20}.header-inner{display:flex;align-items:center;justify-content:space-between}.brand{display:flex;align-items:center;gap:11px;font-weight:780;font-size:18px;letter-spacing:-.6px}.brand-icon{width:36px;height:36px;border-radius:10px;background:#1f2937;display:grid;place-items:center;gap:3px;padding:9px}.brand-icon i{height:2px;background:#fff;width:100%;display:block;border-radius:2px}.brand-name span{font-weight:450;color:#7a8493}.nav{display:flex;gap:30px;color:#586477;font-size:13px;font-weight:560}.nav a:hover,.footer-links a:hover{color:var(--blue)}.header-cta,.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:8px;padding:12px 18px;font-size:13px;font-weight:680;transition:background .18s ease,transform .18s ease}.header-cta,.btn-primary{background:var(--blue);color:#fff}.header-cta:hover,.btn-primary:hover{background:var(--blue-dark);transform:translateY(-1px)}.btn-secondary{background:#fff;color:var(--ink);border:1px solid var(--line)}.btn-secondary:hover{border-color:#b8c4d8;background:#fbfcff}.mobile-menu{display:none;background:#fff;border:1px solid var(--line);border-radius:8px;padding:8px 11px}.hero{padding:82px 0 74px;background:linear-gradient(180deg,#fff 0%,#f7f8fa 100%);border-bottom:1px solid var(--line)}.hero-grid{display:grid;grid-template-columns:1.02fr .98fr;align-items:center;gap:68px}.eyebrow{font-size:10px;letter-spacing:1.55px;font-weight:800;color:var(--blue);text-transform:uppercase;display:flex;align-items:center;gap:9px}.eyebrow:before{content:"";width:19px;height:2px;background:currentColor}.hero h1{font-size:clamp(42px,5.1vw,62px);line-height:1.06;letter-spacing:-3px;margin:19px 0 20px;font-weight:760}.hero h1 span{color:var(--blue)}.hero-copy>p{font-size:16px;line-height:1.8;color:var(--muted);max-width:530px;margin:0}.hero-actions{display:flex;align-items:center;gap:23px;margin-top:28px}.hero-link{font-size:13px;font-weight:650;color:#4f5d72}.hero-link:hover{color:var(--blue)}.trust-row{display:flex;gap:20px;flex-wrap:wrap;margin-top:30px;color:#667286;font-size:11px}.trust-row span:before{content:"✓";color:var(--green);font-weight:800;margin-right:7px}.preview{background:#fff;border:1px solid #e4e8ef;border-radius:13px;box-shadow:var(--shadow);overflow:hidden;transform:rotate(.5deg)}.preview-top{height:48px;padding:0 17px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);font-size:11px;color:#697386}.dots{display:flex;gap:5px}.dots i{width:7px;height:7px;border-radius:50%;background:#d8dee8}.preview-label{background:#edf3ff;color:var(--blue);padding:5px 8px;border-radius:5px;font-size:9px;font-weight:750}.preview-toolbar{padding:14px 17px;display:flex;justify-content:space-between;align-items:center;color:#8490a1;font-size:10px}.preview-table{padding:0 17px 12px}.preview-row{display:grid;grid-template-columns:.35fr 1fr 1fr .65fr;gap:10px;align-items:center;padding:12px 4px;border-bottom:1px solid #eef1f5;font-size:10px;color:#566276}.preview-row.head{font-size:9px;color:#8a94a4;font-weight:750;text-transform:uppercase}.status{display:inline-flex;width:max-content;border-radius:20px;padding:4px 7px;background:#eaf6ef;color:#258052;font-size:9px}.status.pending{background:#fff4df;color:#9a6a16}.preview-bottom{padding:13px 17px;background:#fbfcfd;color:#8490a1;font-size:10px;display:flex;justify-content:space-between}.tool-section{padding:76px 0 84px}.section-heading{text-align:center;max-width:660px;margin:0 auto 30px}.section-heading h2{font-size:35px;letter-spacing:-1.4px;margin:12px 0 10px}.section-heading p{margin:0;color:var(--muted);font-size:14px;line-height:1.7}.section-heading .eyebrow{justify-content:center}.workspace{background:#fff;border:1px solid var(--line);border-radius:13px;box-shadow:0 12px 38px rgba(20,35,60,.055);overflow:hidden}.workspace-head{padding:18px 21px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line)}.workspace-title{display:flex;align-items:center;gap:11px}.workspace-symbol{width:34px;height:34px;border-radius:8px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;font-size:17px}.workspace-title strong{font-size:13px;display:block}.workspace-title small{display:block;color:#8791a0;font-size:10px;margin-top:3px}.workspace-actions{display:flex;gap:8px}.small-btn{background:#fff;border:1px solid var(--line);border-radius:7px;padding:8px 11px;font-size:11px;font-weight:650;color:#536075}.small-btn:hover{border-color:#bdc9db}.small-btn:disabled{opacity:.4;cursor:not-allowed}.drop-zone{margin:20px;border:1px dashed #cbd4e1;background:#fbfcfe;border-radius:10px;min-height:218px;display:flex;align-items:center;justify-content:center;flex-direction:column;text-align:center;padding:24px;transition:.2s}.drop-zone.drag{border-color:var(--blue);background:#f1f5ff}.upload-icon{width:43px;height:43px;border-radius:11px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;font-size:21px;margin-bottom:13px}.drop-zone strong{font-size:14px}.drop-zone p{margin:7px 0 15px;color:#8490a1;font-size:12px}.browse-link{color:var(--blue);font-weight:700;text-decoration:underline;text-underline-offset:3px;cursor:pointer}.drop-zone small{margin-top:12px;color:#98a1ae;font-size:10px}.workspace-foot{padding:13px 20px;border-top:1px solid var(--line);display:flex;justify-content:space-between;color:#8791a0;font-size:10px}.privacy-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:#2b9b69;margin-right:6px}.data-area{padding:0 20px 18px}.data-toolbar{display:flex;gap:12px;justify-content:space-between;align-items:center;padding:17px 0}.search-input{width:min(360px,100%);border:1px solid var(--line);border-radius:7px;padding:10px 12px;font-size:12px;outline:none}.search-input:focus{border-color:#91a9e8;box-shadow:0 0 0 3px #edf2ff}.data-actions{display:flex;gap:7px;flex-wrap:wrap}.table-meta{display:flex;justify-content:space-between;color:#8791a0;font-size:10px;margin:0 0 9px}.table-scroll{overflow:auto;border:1px solid var(--line);border-radius:8px;max-height:470px}table{border-collapse:collapse;width:100%;min-width:580px;font-size:12px}th,td{padding:11px 13px;text-align:left;border-bottom:1px solid #edf0f4;white-space:nowrap}th{position:sticky;top:0;background:#f8f9fb;color:#566276;font-size:10px;text-transform:uppercase;letter-spacing:.5px;z-index:1}th button{border:0;background:none;color:inherit;font-size:inherit;font-weight:750;padding:0}td{color:#354155}tbody tr:hover{background:#fafcff}td[contenteditable=true]{background:#fff9e9;outline:2px solid #e7b84e;outline-offset:-2px}.table-empty{text-align:center;color:#8490a1;padding:30px}.table-bottom{padding:11px 2px 0;color:#8791a0;font-size:10px;display:flex;justify-content:space-between}.features-section{padding:78px 0;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:35px}.feature-card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:23px 22px}.feature-icon{width:34px;height:34px;border-radius:8px;background:#edf3ff;color:var(--blue);display:grid;place-items:center;font-size:16px}.feature-card h3{font-size:14px;margin:16px 0 7px}.feature-card p{font-size:12px;color:var(--muted);line-height:1.75;margin:0}.steps-section{padding:78px 0}.steps-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:90px;align-items:start}.steps-intro h2,.faq-intro h2{font-size:34px;line-height:1.15;letter-spacing:-1.4px;margin:13px 0}.steps-intro p,.faq-intro p{color:var(--muted);font-size:13px;line-height:1.8}.steps-list{border-top:1px solid var(--line)}.step{display:grid;grid-template-columns:55px 1fr;gap:17px;padding:22px 0;border-bottom:1px solid var(--line)}.step-no{font-size:12px;color:var(--blue);font-weight:800}.step h3{font-size:14px;margin:0 0 6px}.step p{font-size:12px;line-height:1.7;color:var(--muted);margin:0}.faq-section{padding:76px 0;background:#fff;border-top:1px solid var(--line)}.faq-layout{display:grid;grid-template-columns:.75fr 1.25fr;gap:65px}.faq-list details{border-bottom:1px solid var(--line);padding:17px 0}.faq-list summary{cursor:pointer;list-style:none;font-size:13px;font-weight:680;display:flex;justify-content:space-between;gap:20px}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:"+";color:var(--blue);font-size:18px}.faq-list details[open] summary:after{content:"−"}.faq-list details p{font-size:12px;color:var(--muted);line-height:1.8;margin:12px 0 0}.closing{background:#172033;color:#fff;padding:53px 0}.closing-inner{display:flex;align-items:center;justify-content:space-between;gap:24px}.closing h2{font-size:27px;letter-spacing:-.8px;margin:9px 0}.closing p{color:#c2cad6;font-size:12px;margin:0}.btn-light{background:#fff;color:#172033}.site-footer{background:#111a29;color:#c3cbd7;padding:32px 0}.footer-inner{display:flex;justify-content:space-between;align-items:center;gap:25px;flex-wrap:wrap}.footer-brand{color:#fff;font-size:14px;font-weight:750}.footer-links{display:flex;gap:20px;font-size:11px}.footer-links a{color:#c3cbd7}.copyright{font-size:10px;color:#8995a6}.toast{position:fixed;bottom:22px;left:50%;transform:translate(-50%,20px);opacity:0;pointer-events:none;background:#172033;color:#fff;padding:11px 16px;border-radius:8px;font-size:12px;box-shadow:var(--shadow);transition:.2s;z-index:40}.toast.show{opacity:1;transform:translate(-50%,0)}[hidden]{display:none!important}
-@media(max-width:900px){.hero-grid{gap:35px}.hero h1{font-size:48px}.steps-grid{gap:45px}}
-@media(max-width:700px){.container{width:calc(100% - 34px)}.site-header{height:66px}.nav,.header-cta{display:none}.mobile-menu{display:block}.hero{padding:58px 0}.hero-grid{grid-template-columns:1fr;gap:35px}.hero h1{font-size:43px;letter-spacing:-2px}.hero-copy>p{font-size:14px}.preview{max-width:550px;width:100%;margin:auto}.tool-section,.features-section,.steps-section,.faq-section{padding:58px 0}.section-heading h2{font-size:29px}.workspace-head{padding:14px}.drop-zone{margin:12px;min-height:190px}.workspace-foot{padding:11px 13px}.data-area{padding:0 12px 14px}.data-toolbar{align-items:stretch;flex-direction:column}.search-input{width:100%}.data-actions{justify-content:flex-end}.feature-grid{grid-template-columns:1fr 1fr;gap:10px}.feature-card{padding:17px 15px}.steps-grid,.faq-layout{grid-template-columns:1fr;gap:28px}.steps-intro h2,.faq-intro h2{font-size:30px}.closing-inner{align-items:flex-start;flex-direction:column}.footer-inner{align-items:flex-start;flex-direction:column;gap:16px}.footer-links{flex-wrap:wrap;gap:15px}.trust-row{gap:12px}}
-@media(max-width:420px){.hero h1{font-size:37px}.hero-actions{gap:14px}.btn{padding:11px 13px}.feature-grid{grid-template-columns:1fr}.workspace-actions{gap:5px}.small-btn{padding:7px 8px;font-size:10px}.preview-row{font-size:8px;gap:5px}.preview-table{padding:0 10px}.preview-toolbar,.preview-top,.preview-bottom{padding-left:12px;padding-right:12px}}
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
-
-.mobile-nav{display:none;position:absolute;top:65px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:15px 24px;gap:14px;flex-direction:column;box-shadow:0 12px 24px rgba(20,35,60,.07);z-index:21}.mobile-nav a{font-size:13px;color:#586477;font-weight:600}.mobile-nav.open{display:flex}
-
-/* Minimal black-and-white visual system */
-:root{--ink:#111;--muted:#666;--line:#e5e5e5;--paper:#fff;--wash:#fff;--blue:#111;--blue-dark:#333;--green:#111;--shadow:none;color-scheme:light}
-body{font-family:"Inter",Arial,sans-serif;background:#fff;color:#111;-webkit-font-smoothing:antialiased}
-.site-header{background:#fff;border-bottom:1px solid #e5e5e5}
-.brand-icon{background:#111;border-radius:5px}
-.brand-name span{color:#777}
-.nav{color:#555}
-.nav a:hover,.footer-links a:hover,.hero-link:hover{color:#111;text-decoration:underline;text-underline-offset:4px}
-.header-cta,.btn-primary,.btn-light{background:#111;color:#fff;border:1px solid #111;border-radius:4px;box-shadow:none}
-.header-cta:hover,.btn-primary:hover,.btn-light:hover{background:#333;color:#fff;border-color:#333;transform:none}
-.btn-secondary{background:#fff;color:#111;border:1px solid #bbb;border-radius:4px}
-.btn-secondary:hover{background:#f5f5f5;border-color:#111}
-.btn{border-radius:4px;font-weight:600;transition:background .15s ease,color .15s ease}
-.mobile-menu{border-radius:4px;color:#111}
-.mobile-nav{background:#fff}
-.hero{background:#fff;border-bottom:1px solid #e5e5e5}
-.eyebrow{color:#555;letter-spacing:1px}
-.eyebrow:before{background:#111}
-.hero h1{font-weight:700;letter-spacing:-2px}
-.hero h1 span{color:#111}
-.hero-copy>p,.section-heading p{color:#666}
-.hero-link{color:#333}
-.trust-row{color:#666}
-.trust-row span:before{color:#111}
-.preview{border:1px solid #ddd;border-radius:5px;box-shadow:none;transform:none}
-.preview-top{color:#555}
-.preview-label{background:#f1f1f1;color:#111;border-radius:3px}
-.preview-row{color:#444}
-.preview-row.head{color:#666}
-.status,.status.pending{background:#f1f1f1;color:#222;border-radius:3px}
-.preview-bottom{background:#fafafa;color:#666}
-.workspace{border-radius:5px;box-shadow:none;border-color:#ddd}
-.workspace-symbol,.upload-icon,.feature-icon{background:#f1f1f1;color:#111;border-radius:4px}
-.workspace-head{border-color:#e5e5e5}
-.small-btn{background:#fff;color:#111;border:1px solid #bbb;border-radius:4px}
-.small-btn:hover{background:#f3f3f3;border-color:#111}
-.small-btn:disabled{opacity:.4}
-.drop-zone{background:#fff;border:1px dashed #aaa;border-radius:4px}
-.drop-zone.drag{border-color:#111;background:#f8f8f8}
-.browse-link{color:#111}
-.search-input{border-radius:4px;color:#111}
-.search-input:focus{border-color:#111;box-shadow:0 0 0 2px #eee}
-th{background:#f5f5f5;color:#444}
-td{color:#333}
-tbody tr:hover{background:#fafafa}
-td[contenteditable=true]{background:#fffdf3;outline-color:#888}
-.feature-card{border-radius:4px;box-shadow:none}
-.feature-card h3{font-weight:650}
-.steps-list,.step,.faq-list details{border-color:#e5e5e5}
-.step-no{color:#111}
-.faq-list summary:after{color:#111}
-.closing{background:#111;color:#fff}
-.closing .eyebrow{color:#ccc}
-.closing .eyebrow:before{background:#fff}
-.closing p{color:#ccc}
-.btn-light{background:#fff;color:#111;border-color:#fff}
-.btn-light:hover{background:#eee;color:#111;border-color:#eee}
-.site-footer{background:#111;color:#ccc}
-.footer-brand{color:#fff}
-.footer-links a{color:#ccc}
-.copyright{color:#999}
-.toast{background:#111;border-radius:4px;box-shadow:none}
-@media(max-width:700px){.mobile-nav{border-color:#e5e5e5;box-shadow:0 8px 16px rgba(0,0,0,.06)}}
-
-.content-section{padding:70px 0;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.content-inner{max-width:900px}.content-copy h2{font-size:30px;line-height:1.2;letter-spacing:-1px;margin:13px 0 17px}.content-copy h3{font-size:16px;margin:25px 0 9px}.content-copy p{font-size:13px;line-height:1.85;color:var(--muted);margin:0 0 13px}.content-copy strong{color:var(--ink)}@media(max-width:700px){.content-section{padding:52px 0}.content-copy h2{font-size:26px}}
-</style>
-
-<style>
-:root{--ink:#171717!important;--muted:#707070!important;--line:#dededb!important;--paper:#fff!important;--wash:#f7f7f5!important;--blue:#111!important;--blue-dark:#333!important;--green:#111!important;--shadow:none!important}
-body{background:#f7f7f5!important;color:#171717!important;font-family:Inter,Arial,sans-serif!important}
-.site-header,.hero{background:#f7f7f5!important}
-.site-header{height:78px!important;border-color:#dededb!important}
-.brand-icon{background:#111!important;border-radius:3px!important}
-.header-cta,.btn-primary{background:#111!important;color:#fff!important;border:1px solid #111!important;border-radius:2px!important}
-.header-cta:hover,.btn-primary:hover{background:#333!important;transform:none!important}
-.btn-secondary,.small-btn{border-radius:2px!important}
-.hero{padding:91px 0 85px!important}
-.hero-grid{gap:72px!important}
-.hero h1{font-size:clamp(48px,5.6vw,72px)!important;line-height:1.01!important;letter-spacing:-4.4px!important;font-weight:650!important}
-.hero h1 span{color:#858585!important;font-weight:500!important}
-.hero-copy>p{font-size:15px!important;line-height:1.85!important;color:#666!important}
-.eyebrow{color:#686868!important;letter-spacing:1.5px!important}
-.eyebrow:before{background:#111!important}
-.trust-row{border-top:1px solid #dededb!important;padding-top:17px!important}
-.trust-row span:before{content:"—"!important;color:#111!important}
-.preview{border:1px solid #d6d6d2!important;border-radius:2px!important;box-shadow:12px 12px 0 #e9e9e5!important;transform:none!important}
-.preview-label,.status,.status.pending{border-radius:0!important;background:#efefec!important;color:#222!important}
-.preview-toolbar,.preview-bottom{color:#777!important}
-.tool-section{padding:93px 0 100px!important;background:#fff!important}
-.section-heading{text-align:left!important;max-width:690px!important;margin:0 0 32px!important}
-.section-heading .eyebrow{justify-content:flex-start!important}
-.section-heading h2{font-size:clamp(31px,3.2vw,42px)!important;letter-spacing:-1.8px!important;font-weight:650!important}
-.section-heading p{color:#777!important}
-.workspace{border:1px solid #d8d8d4!important;border-radius:2px!important;box-shadow:0 10px 30px rgba(0,0,0,.035)!important}
-.workspace-symbol,.upload-icon,.feature-icon{background:#111!important;color:#fff!important;border-radius:0!important}
-.drop-zone{background:#fafaf8!important;border:1px dashed #bcbcb7!important;border-radius:0!important}
-.drop-zone.drag{border-color:#111!important;background:#f1f1ee!important}
-.browse-link{color:#111!important}
-.search-input{border-radius:2px!important}
-.search-input:focus{border-color:#111!important;box-shadow:0 0 0 2px #eee!important}
-th{background:#f1f1ee!important;color:#555!important}
-td{color:#333!important}
-tbody tr:hover{background:#fafaf8!important}
-.features-section,.faq-section{background:#f7f7f5!important}
-.features-section{padding:91px 0!important}
-.feature-grid{gap:0!important;border-top:1px solid #dcdcd8!important;border-left:1px solid #dcdcd8!important}
-.feature-card{background:transparent!important;border:0!important;border-right:1px solid #dcdcd8!important;border-bottom:1px solid #dcdcd8!important;border-radius:0!important;box-shadow:none!important;padding:27px 25px!important;min-height:170px}
-.feature-card p,.steps-intro p,.faq-intro p,.step p,.faq-list details p{color:#777!important}
-.steps-section{padding:92px 0!important}
-.steps-grid{gap:100px!important}
-.steps-intro h2,.faq-intro h2{font-weight:650!important;letter-spacing:-1.8px!important}
-.step-no,.faq-list summary:after{color:#111!important}
-.faq-section{padding:90px 0!important}
-.faq-list details{border-color:#d9d9d5!important}
-.closing,.site-footer{background:#111!important}
-.closing .eyebrow{color:#aaa!important}
-.closing .eyebrow:before{background:#fff!important}
-.closing p{color:#aaa!important}
-.btn-light{background:#fff!important;color:#111!important;border:1px solid #fff!important;border-radius:2px!important}
-.site-footer{border-top:1px solid #333!important}
-.toast{background:#111!important;border-radius:0!important}
-@media(max-width:700px){.hero{padding:60px 0 58px!important}.hero-grid{gap:38px!important}.hero h1{font-size:47px!important;letter-spacing:-2.8px!important}.preview{box-shadow:7px 7px 0 #e9e9e5!important}.tool-section,.features-section,.steps-section,.faq-section{padding:62px 0!important}.section-heading{text-align:left!important}.feature-grid{gap:0!important}.feature-card{padding:19px 15px!important;min-height:160px}.steps-grid{gap:30px!important}}
-@media(max-width:420px){.hero h1{font-size:39px!important}.feature-grid{grid-template-columns:1fr!important}}
+:root {
+  color-scheme: light;
+  --ink: #202d29; --muted: #52635b; --line: #cad2cb;
+  --paper: #fff; --canvas: #f4f5f1; --accent: #1b574a;
+  --accent-hover: #124237; --selection: #e9f3ed;
+  --mono: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--canvas); color: var(--ink); font-size: 15px; line-height: 1.6; }
+a { color: var(--accent); text-underline-offset: 4px; }
+button,input { font: inherit; }
+button { cursor: pointer; }
+button:disabled { cursor: not-allowed; opacity: .45; }
+:focus-visible { outline: 3px solid #287b67; outline-offset: 3px; }
+[hidden] { display: none !important; }
+.container { width: min(1200px, calc(100% - 48px)); margin: 0 auto; }
+.skip-link { position: fixed; top: 8px; left: 8px; transform: translateY(-160%); background: var(--paper); padding: 10px 15px; z-index: 20; }
+.skip-link:focus { transform: none; }
+.site-header { background: var(--paper); border-bottom: 1px solid var(--line); }
+.header-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.brand { color: var(--ink); text-decoration: none; display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; letter-spacing: -.7px; white-space: nowrap; }
+.brand-mark { display: inline-grid; width: 26px; height: 26px; grid-template-columns: 6px 1fr; grid-template-rows: repeat(3, 1fr); gap: 3px; padding: 4px; background: var(--accent); border-radius: 5px; }
+.brand-mark i { background: #fff; border-radius: 1px; }
+.site-nav { display: flex; align-items: center; gap: 25px; }
+.site-nav a { color: var(--muted); font-weight: 550; text-decoration: none; font-size: 13px; }
+.site-nav a:hover { color: var(--accent); text-decoration: underline; }
+.source-link { display: inline-flex; align-items: center; gap: 6px; }
+.source-link span { font-size: 13px; }
+.main-content { padding-top: 46px; padding-bottom: 46px; }
+.intro { display: flex; align-items: flex-end; justify-content: space-between; gap: 28px; margin-bottom: 28px; }
+.intro h1 { font-size: clamp(30px, 4vw, 40px); line-height: 1.15; letter-spacing: -1.5px; margin: 0 0 9px; font-weight: 650; }
+.intro p { margin: 0; color: var(--muted); font-size: 15px; }
+.local-note { color: var(--muted); font-size: 13px; white-space: nowrap; display: inline-flex; align-items: center; gap: 7px; }
+.local-note::before { content: ""; height: 9px; width: 9px; border: 2px solid var(--accent); border-radius: 50%; }
+.workspace { background: var(--paper); border: 1px solid var(--line); border-radius: 9px; min-width: 0; }
+.workspace-head { min-height: 67px; display: flex; align-items: center; justify-content: space-between; gap: 15px; padding: 12px 18px; border-bottom: 1px solid var(--line); border-radius: 9px 9px 0 0; }
+.file-status { margin: 0; color: var(--ink); font: 500 13px/1.5 var(--mono); overflow-wrap: anywhere; min-width: 0; }
+.workspace-actions,.data-actions { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.btn { display: inline-flex; justify-content: center; align-items: center; min-height: 40px; gap: 8px; padding: 9px 14px; font-size: 13px; font-weight: 600; border: 1px solid var(--line); border-radius: 5px; background: var(--paper); color: var(--ink); text-decoration: none; transition: background-color .15s, border-color .15s; }
+.btn:hover:not(:disabled) { background: var(--canvas); border-color: var(--accent); }
+.btn-primary { background: var(--accent); color: var(--paper); border-color: var(--accent); }
+.btn-primary:hover:not(:disabled) { background: var(--accent-hover); border-color: var(--accent-hover); }
+.drop-zone { min-height: 302px; margin: 18px; border: 1px dashed #899c90; border-radius: 5px; background: #fbfcfa; padding: 32px 20px; display: grid; place-items: center; text-align: center; transition: background-color .15s, border-color .15s; }
+.drop-zone.drag { background: var(--selection); border: 2px dashed var(--accent); padding: 31px 19px; }
+.empty-content { display: flex; align-items: center; flex-direction: column; max-width: 420px; }
+.file-sheet { width: 43px; height: 51px; padding: 19px 8px 8px; display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: repeat(3, 1fr); gap: 3px; border: 1.5px solid #7f9689; border-radius: 3px; color: var(--accent); background: var(--paper); margin-bottom: 16px; }
+.file-sheet i { background: #d1ded5; border-radius: 1px; }
+.empty-content h2 { font-size: 20px; font-weight: 650; letter-spacing: -.4px; margin: 0; }
+.empty-content p { margin: 5px 0 20px; color: var(--muted); font-size: 14px; }
+.workspace-foot { border-top: 1px solid var(--line); display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 12px 18px; color: var(--muted); font-size: 12px; }
+.workspace-foot a { color: var(--accent); }
+.data-area { padding: 0 18px 18px; min-width: 0; }
+.data-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 0; }
+.search-input { width: min(360px, 100%); min-height: 40px; padding: 8px 12px; border: 1px solid var(--line); border-radius: 5px; background: var(--paper); color: var(--ink); font-size: 14px; }
+.search-input::placeholder { color: var(--muted); }
+.table-meta,.table-bottom { display: flex; justify-content: space-between; gap: 10px; color: var(--muted); font-size: 12px; }
+.table-meta { margin-bottom: 9px; }
+.table-bottom { padding-top: 10px; }
+.table-scroll { max-height: 480px; overflow: auto; border: 1px solid var(--line); border-radius: 5px; }
+table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 440px; font-size: 13px; }
+th,td { border-bottom: 1px solid #e0e5df; border-right: 1px solid #e0e5df; padding: 11px 13px; text-align: left; white-space: nowrap; }
+th:last-child,td:last-child { border-right: 0; }
+tbody tr:last-child td { border-bottom: 0; }
+th { background: var(--canvas); color: var(--ink); position: sticky; top: 0; z-index: 1; font-weight: 650; }
+th button { padding: 0; border: 0; background: transparent; color: inherit; font-size: inherit; font-weight: inherit; }
+td:first-child,th:first-child { color: var(--muted); background: #f8f9f6; font-family: var(--mono); font-variant-numeric: tabular-nums; width: 54px; text-align: right; }
+tbody tr:hover td:not(:first-child) { background: #f7faf7; }
+td[contenteditable="plaintext-only"] { background: var(--selection) !important; outline: 2px solid var(--accent); outline-offset: -2px; white-space: pre-wrap; }
+td:focus-visible { outline-offset: -2px; }
+.table-empty { text-align: center; padding: 25px; color: var(--muted); }
+.guide { border-top: 1px solid var(--line); padding-top: 30px; margin-top: 42px; display: grid; grid-template-columns: 1fr 1fr; gap: clamp(35px, 7vw, 92px); }
+.guide h2 { margin: 0 0 14px; font-size: 24px; line-height: 1.25; letter-spacing: -.6px; font-weight: 650; }
+.guide h3 { font-weight: 650; font-size: 15px; margin: 0 0 4px; }
+.guide p { color: var(--muted); margin: 0 0 17px; font-size: 14px; line-height: 1.7; }
+.guide p:last-child { margin-bottom: 0; }
+.notes { border-left: 1px solid var(--line); padding-left: 30px; }
+.notes dl { margin: 0; }
+.notes dt { font-weight: 650; font-size: 14px; }
+.notes dd { margin: 4px 0 15px; color: var(--muted); font-size: 14px; line-height: 1.7; }
+.notes dd:last-child { margin-bottom: 0; }
+.site-footer { border-top: 1px solid var(--line); padding: 19px 0; color: var(--muted); font-size: 12px; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.footer-inner a { font-size: 12px; }
+.toast { position: fixed; bottom: 20px; left: 50%; transform: translate(-50%, 8px); opacity: 0; pointer-events: none; z-index: 4; background: var(--ink); color: var(--paper); padding: 11px 16px; border-radius: 5px; font-size: 13px; width: max-content; max-width: calc(100% - 30px); transition: opacity .18s, transform .18s; }
+.toast.show { opacity: 1; transform: translate(-50%,0); }
+@media(max-width: 760px) {
+  .container { width: calc(100% - 32px); }
+  .header-inner { min-height: 61px; }
+  .brand { font-size: 18px; }
+  .site-nav { gap: 14px; }
+  .site-nav a { font-size: 12px; }
+  .main-content { padding-top: 30px; }
+  .intro { display: block; margin-bottom: 22px; }
+  .intro h1 { letter-spacing: -.9px; }
+  .local-note { margin-top: 12px; white-space: normal; }
+  .workspace-head { flex-wrap: wrap; padding: 14px; }
+  .data-toolbar { align-items: stretch; flex-direction: column; }
+  .search-input { width: 100%; }
+  .data-area { padding: 0 12px 14px; }
+  .btn { min-height: 44px; }
+  .drop-zone { margin: 12px; min-height: 248px; padding: 25px 15px; }
+  .drop-zone.drag { padding: 24px 14px; }
+  .workspace-foot { padding: 10px 13px; flex-wrap: wrap; }
+  .table-meta,.table-bottom { align-items: flex-start; flex-wrap: wrap; }
+  .guide { grid-template-columns: 1fr; gap: 25px; margin-top: 32px; padding-top: 26px; }
+  .notes { border: 0; border-top: 1px solid var(--line); padding: 24px 0 0; }
+}
+@media(max-width: 390px) {
+  .container { width: calc(100% - 24px); }
+  .site-nav { gap: 10px; }
+  .source-link span { display: none; }
+  .workspace-actions { gap: 6px; }
+  .btn { padding: 8px 10px; }
+}
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; scroll-behavior: auto !important; } }
 </style>
 </head>
 <body>
-<a href="#main" style="position:absolute;left:-9999px;top:auto">Skip to content</a>
-<header class="site-header"><div class="container header-inner">
-<a class="brand" href="#" aria-label="CSV Viewer and Editor home"><span class="brand-icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="brand-name">CSV<span>Desk</span></span></a>
-<nav class="nav" aria-label="Main navigation"><a href="#tool">CSV Tool</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a></nav>
-<a class="header-cta" href="#tool">Open CSV tool <span>↗</span></a><button class="mobile-menu" id="mobileMenu" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
-</div></header>
-<div class="mobile-nav" id="mobileNav"><a href="#tool">CSV Tool</a><a href="#features">Features</a><a href="#how">How it works</a><a href="#faq">FAQ</a></div>
-<main id="main">
-<section class="hero"><div class="container hero-grid">
-<div class="hero-copy"><div class="eyebrow">Simple. Private. Free.</div><h1>Free Online CSV<br><span>Viewer &amp; Editor.</span></h1><p>View CSV files online, search across columns, sort rows and edit cell values in your browser. Export your updated data as CSV or JSON — with no sign-up and no file upload.</p><div class="hero-actions"><a class="btn btn-primary" href="#tool">Open CSV tool <span>→</span></a><a class="hero-link" href="#how">See how it works ↓</a></div><div class="trust-row"><span>No sign-up</span><span>No server upload</span><span>Free to use</span></div></div>
-<div class="preview" aria-label="Preview of a spreadsheet"><div class="preview-top"><div class="dots"><i></i><i></i><i></i></div><span>customer-data.csv</span><span class="preview-label">CSV FILE</span></div><div class="preview-toolbar"><span>⌕ &nbsp; Search rows...</span><span>Export ↓</span></div><div class="preview-table"><div class="preview-row head"><span>#</span><span>Name</span><span>Company</span><span>Status</span></div><div class="preview-row"><span>01</span><span>Olivia Martin</span><span>Northstar</span><span class="status">Active</span></div><div class="preview-row"><span>02</span><span>Noah Williams</span><span>Brightline</span><span class="status">Active</span></div><div class="preview-row"><span>03</span><span>Emma Johnson</span><span>Evergreen</span><span class="status pending">Pending</span></div><div class="preview-row"><span>04</span><span>Liam Brown</span><span>Studio 24</span><span class="status">Active</span></div></div><div class="preview-bottom"><span>● &nbsp; Changes saved locally</span><span>4 rows · 4 columns</span></div></div>
-</div></section>
-<section class="tool-section" id="tool"><div class="container"><div class="section-heading"><div class="eyebrow">The CSV workspace</div><h2>Your data, ready to work with.</h2><p>Drop in a file or choose one from your device to get started.</p></div>
-<div class="workspace"><div class="workspace-head"><div class="workspace-title"><span class="workspace-symbol">▦</span><div><strong>CSV Workspace</strong><small id="fileStatus">No file selected</small></div></div><div class="workspace-actions"><button class="small-btn" id="sampleBtn" type="button">Try sample data</button><button class="small-btn" id="clearBtn" type="button" disabled>Clear</button></div></div>
-<div class="drop-zone" id="dropZone" tabindex="0" role="button" aria-label="Choose or drop a CSV, TSV or TXT file"><div class="upload-icon">↑</div><strong>Drag and drop your file here</strong><p>or <label class="browse-link" for="fileInput">browse files</label> from your device</p><small>Supports CSV, TSV and TXT · Your file stays on this device</small><input id="fileInput" type="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values,text/plain" hidden></div>
-<div class="data-area" id="dataArea" hidden><div class="data-toolbar"><input class="search-input" id="searchInput" type="search" placeholder="Search all columns..." aria-label="Search table"><div class="data-actions"><button class="small-btn" id="undoBtn" type="button" disabled>↶ Undo</button><button class="small-btn" id="exportCsvBtn" type="button">Export CSV ↓</button><button class="small-btn" id="exportJsonBtn" type="button">Export JSON ↓</button></div></div><div class="table-meta"><span id="tableCount">0 rows</span><span>Tip: double-click a cell to edit it</span></div><div class="table-scroll"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div><div class="table-bottom"><span id="editStatus">Ready</span><span id="visibleCount"></span></div></div>
-<div class="workspace-foot"><span><i class="privacy-dot"></i> Files are processed locally in your browser.</span><span>CSV · TSV · TXT</span></div></div><p style="color:#8791a0;font-size:10px;line-height:1.7;margin:13px 2px 0">This tool does not send your file to a server. Keep a copy of your original file before making important changes.</p></div></section>
-<section class="features-section" id="features"><div class="container"><div class="section-heading"><div class="eyebrow">Built for everyday data tasks</div><h2>The essentials, thoughtfully organised.</h2><p>Get useful work done without installing software or learning a complicated interface.</p></div><div class="feature-grid">
-<article class="feature-card"><div class="feature-icon">▤</div><h3>Open files instantly</h3><p>Load CSV, TSV and TXT files directly from your device. Drag and drop makes getting started easier.</p></article>
-<article class="feature-card"><div class="feature-icon">⌕</div><h3>Find data faster</h3><p>Search across every column and sort data to bring the rows you need into view.</p></article>
-<article class="feature-card"><div class="feature-icon">✎</div><h3>Edit in your browser</h3><p>Update cell values right inside the table. Undo recent edits whenever you need to step back.</p></article>
-<article class="feature-card"><div class="feature-icon">⇩</div><h3>Export your work</h3><p>Download your updated data as a CSV file or convert it into JSON.</p></article>
-<article class="feature-card"><div class="feature-icon">◈</div><h3>Private by design</h3><p>Your data is processed in your browser. The tool does not upload files to a server.</p></article>
-<article class="feature-card"><div class="feature-icon">▣</div><h3>Works across devices</h3><p>A responsive workspace that adapts to desktop, tablet and mobile screens.</p></article>
-</div></div></section>
-<section class="content-section" aria-labelledby="csv-guide-title"><div class="container content-inner"><div class="content-copy"><div class="eyebrow">About the tool</div><h2 id="csv-guide-title">A simple way to view and edit CSV files online</h2><p>A CSV (comma-separated values) file stores table data as plain text. It is commonly used to move information between spreadsheets, databases and business applications. With CSV Desk, you can open a CSV file in your browser and work with its rows and columns without installing desktop software.</p><p>Use the online CSV viewer to inspect data, search for a value across columns, sort a column, or double-click a cell to make an edit. When you are finished, export the updated table as a CSV file or a JSON file for another workflow.</p><h3>Private, browser-based CSV editing</h3><p>Your selected file is processed locally in your browser rather than uploaded to this website. This makes the tool convenient for everyday data checks and quick edits. Keep your original file as a backup before changing important data.</p><p><strong>Supported formats:</strong> CSV (comma-separated), TSV (tab-separated) and TXT files using common delimiters. Excel workbooks such as XLS and XLSX are not supported by this tool.</p></div></div></section>
-<section class="steps-section" id="how"><div class="container steps-grid"><div class="steps-intro"><div class="eyebrow">How it works</div><h2>A simple workflow, from start to finish.</h2><p>No account, installation or complicated setup. Just open your file and get to work.</p><a class="btn btn-primary" href="#tool">Try it for free →</a></div><div class="steps-list"><article class="step"><span class="step-no">01</span><div><h3>Choose your file</h3><p>Drop a CSV, TSV or TXT file into the workspace, or browse your device to select it.</p></div></article><article class="step"><span class="step-no">02</span><div><h3>View, search and edit</h3><p>Explore your rows, sort columns, search for values and edit cells directly in the table.</p></div></article><article class="step"><span class="step-no">03</span><div><h3>Export when you're done</h3><p>Download your updated data as a CSV or JSON file and continue working wherever you need.</p></div></article></div></div></section>
-<section class="faq-section" id="faq"><div class="container faq-layout"><div class="faq-intro"><div class="eyebrow">Good to know</div><h2>Frequently asked questions.</h2><p>Quick answers about using the CSV viewer and editor.</p></div><div class="faq-list">
-<details><summary>Is this CSV viewer free to use?</summary><p>Yes. You can open, view, search, sort, edit and export files for free. No account or subscription is required.</p></details>
-<details><summary>Are my CSV files uploaded anywhere?</summary><p>No. File processing happens in your browser. The contents of your selected file are not sent to a server.</p></details>
-<details><summary>Which file formats are supported?</summary><p>The tool supports comma-separated CSV files, tab-separated TSV files and plain text files using common delimiters.</p></details>
-<details><summary>Can I edit data and download the changes?</summary><p>Yes. Double-click a cell to edit its value, then use Export CSV or Export JSON to download your updated data.</p></details>
-<details><summary>Do I need to install any software?</summary><p>No installation is needed. Open this page in a modern browser on your desktop, tablet or phone.</p></details>
-</div></div></section>
-<section class="closing"><div class="container closing-inner"><div><div class="eyebrow" style="color:#9db9ff">Ready when you are</div><h2>Make your next CSV task simpler.</h2><p>Open a file and get straight to the data that matters.</p></div><a class="btn btn-light" href="#tool">Open CSV workspace →</a></div></section>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="brand" aria-label="CSV Desk home"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>CSV Desk</a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="#tool">Workspace</a>
+      <a href="#guide">Guide</a>
+      <a class="source-link" href="https://github.com/ashokkumar562002-coder/csv-viewer-editor" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </nav>
+  </div>
+</header>
+<main id="main" class="container main-content">
+  <div class="intro">
+    <div>
+      <h1>Online CSV viewer &amp; editor</h1>
+      <p>Open, search, sort and edit your files. Export as CSV or JSON.</p>
+    </div>
+    <span class="local-note">Files stay in your browser</span>
+  </div>
+
+  <section class="workspace" id="tool" aria-label="CSV workspace">
+    <div class="workspace-head">
+      <p class="file-status" id="fileStatus" aria-live="polite">No file open</p>
+      <div class="workspace-actions">
+        <button class="btn" id="openBtn" type="button" hidden>Open file</button>
+        <button class="btn" id="sampleBtn" type="button">Try sample</button>
+        <button class="btn" id="clearBtn" type="button" disabled hidden>Clear</button>
+      </div>
+    </div>
+    <input id="fileInput" type="file" accept=".csv,.tsv,.txt,text/csv,text/tab-separated-values,text/plain" hidden>
+    <div class="drop-zone" id="dropZone">
+      <div class="empty-content">
+        <span class="file-sheet" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+        <h2>Drop a file here</h2>
+        <p>CSV, TSV or delimited TXT files</p>
+        <button class="btn btn-primary" id="browseBtn" type="button">Choose file</button>
+      </div>
+    </div>
+    <div class="data-area" id="dataArea" hidden>
+      <div class="data-toolbar">
+        <input class="search-input" id="searchInput" type="search" placeholder="Search rows…" aria-label="Search all table columns">
+        <div class="data-actions">
+          <button class="btn" id="undoBtn" type="button" disabled>Undo</button>
+          <button class="btn btn-primary" id="exportCsvBtn" type="button">Export CSV</button>
+          <button class="btn" id="exportJsonBtn" type="button">Export JSON</button>
+        </div>
+      </div>
+      <div class="table-meta"><span id="tableCount"></span><span>Double-click a cell, or focus it and press Enter, to edit.</span></div>
+      <div class="table-scroll" tabindex="0" role="region" aria-label="Editable data table"><table aria-label="CSV rows"><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div>
+      <div class="table-bottom"><span id="editStatus" aria-live="polite">Ready</span><span id="visibleCount" aria-live="polite"></span></div>
+    </div>
+    <div class="workspace-foot"><span>No account or software installation required.</span><a href="#guide">File help</a></div>
+  </section>
+
+  <section class="guide" id="guide" aria-labelledby="guide-title">
+    <div>
+      <h2 id="guide-title">Working with CSV files</h2>
+      <p>CSV Desk opens tabular text files directly in your browser. Choose a file or try the sample to see the editor.</p>
+      <h3>Search, sort and edit</h3>
+      <p>Search matches values across all columns. Select a column heading to sort the rows. Double-click a cell or focus it and press Enter to edit; press Enter to commit or Escape to cancel. Undo reverses recent cell edits.</p>
+      <h3>Save your changes</h3>
+      <p>Download an updated CSV, or export JSON for use in another application. Your original file is unchanged.</p>
+    </div>
+    <div class="notes">
+      <h2>File support</h2>
+      <dl>
+        <dt>CSV, TSV and TXT</dt>
+        <dd>Common delimiters are detected automatically. Excel workbooks (.xlsx and .xls) are not supported; export them as CSV first.</dd>
+        <dt>Privacy</dt>
+        <dd>Your file is read and edited on this device without sending its contents to a server. Export before leaving the page to keep your edits.</dd>
+        <dt>Cost</dt>
+        <dd>CSV Desk is free to use, with no sign-up or software installation.</dd>
+      </dl>
+    </div>
+  </section>
 </main>
-<footer class="site-footer"><div class="container footer-inner"><a class="footer-brand" href="#">CSV Desk</a><div class="footer-links"><a href="#tool">CSV Workspace</a><a href="#features">Features</a><a href="#faq">FAQ</a><a href="https://github.com/ashokkumar562002-coder/csv-viewer-editor" target="_blank" rel="noopener noreferrer">Source code ↗</a></div><span class="copyright">© <span id="year"></span> CSV Desk. Free to use.</span></div></footer>
+<footer class="site-footer"><div class="container footer-inner"><span>© <span id="year"></span> CSV Desk</span><a href="https://github.com/ashokkumar562002-coder/csv-viewer-editor" target="_blank" rel="noopener noreferrer">View source on GitHub</a></div></footer>
 <div class="toast" id="toast" role="status" aria-live="polite"></div>
 <script>
 (() => {
 const $ = id => document.getElementById(id);
 const fileInput=$('fileInput'),dropZone=$('dropZone'),dataArea=$('dataArea'),tableHead=$('tableHead'),tableBody=$('tableBody'),searchInput=$('searchInput');
-let headers=[],rows=[],history=[],fileName='data.csv',sortState={column:-1,direction:1};
+let headers=[],rows=[],history=[],dirty=false,fileName='data.csv',sortState={column:-1,direction:1};
 $('year').textContent=new Date().getFullYear();
 function notify(message){const toast=$('toast');toast.textContent=message;toast.classList.add('show');clearTimeout(notify.timer);notify.timer=setTimeout(()=>toast.classList.remove('show'),2400)}
 function parseDelimited(text,delimiter){const output=[];let row=[],value='',quoted=false;for(let i=0;i<text.length;i++){const ch=text[i],next=text[i+1];if(ch==='"'){if(quoted&&next==='"'){value+='"';i++}else quoted=!quoted}else if(ch===delimiter&&!quoted){row.push(value);value=''}else if((ch==='\n'||ch==='\r')&&!quoted){if(ch==='\r'&&next==='\n')i++;row.push(value);if(row.some(v=>v!==''))output.push(row);row=[];value=''}else value+=ch}row.push(value);if(row.some(v=>v!==''))output.push(row);return output}
 function detectDelimiter(text){const line=text.split(/\r?\n/).find(v=>v.trim())||'';const choices=[',','\t',';','|'];return choices.map(d=>({d,n:(line.match(new RegExp(d==='\t'?'\t':d==='|'?'\\|':d===';'?';':',','g'))||[]).length})).sort((a,b)=>b.n-a.n)[0].d}
-function loadText(text,name){const parsed=parseDelimited(text.replace(/^\uFEFF/,''),detectDelimiter(text));if(!parsed.length){notify('This file appears to be empty.');return}headers=parsed.shift().map((h,i)=>h||'Column '+(i+1));rows=parsed.map(row=>headers.map((_,i)=>row[i]??''));history=[];fileName=name||'data.csv';sortState={column:-1,direction:1};searchInput.value='';$('fileStatus').textContent=fileName+' · '+rows.length.toLocaleString()+' rows';$('dropZone').hidden=true;dataArea.hidden=false;$('clearBtn').disabled=false;render();notify('File ready to edit')}
-function render(){tableHead.replaceChildren();tableBody.replaceChildren();const headRow=document.createElement('tr');const numberHead=document.createElement('th');numberHead.textContent='#';headRow.append(numberHead);headers.forEach((name,index)=>{const th=document.createElement('th'),button=document.createElement('button');button.type='button';button.textContent=name+(sortState.column===index?(sortState.direction===1?' ↑':' ↓'):' ↕');button.addEventListener('click',()=>sortBy(index));th.append(button);headRow.append(th)});tableHead.append(headRow);const query=searchInput.value.trim().toLocaleLowerCase();const visible=rows.map((row,index)=>({row,index})).filter(item=>!query||item.row.some(v=>String(v).toLocaleLowerCase().includes(query)));if(!visible.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=headers.length+1;td.className='table-empty';td.textContent='No matching rows found.';tr.append(td);tableBody.append(tr)}else visible.forEach(({row,index})=>{const tr=document.createElement('tr'),number=document.createElement('td');number.textContent=String(index+1);tr.append(number);row.forEach((value,column)=>{const td=document.createElement('td');td.textContent=value;td.title='Double-click to edit';td.addEventListener('dblclick',()=>editCell(td,index,column));tr.append(td)});tableBody.append(tr)});$('tableCount').textContent=rows.length.toLocaleString()+' rows · '+headers.length+' columns';$('visibleCount').textContent=visible.length.toLocaleString()+' rows shown';$('editStatus').textContent=history.length?'Changes made · export to save your edits':'Ready';$('undoBtn').disabled=!history.length}
-function editCell(cell,rowIndex,columnIndex){if(cell.isContentEditable)return;const before=rows[rowIndex][columnIndex];cell.contentEditable='true';cell.focus();const finish=()=>{cell.contentEditable='false';const after=cell.textContent;if(after!==before){history.push(rows.map(row=>row.slice()));rows[rowIndex][columnIndex]=after;render();notify('Cell updated')}};cell.addEventListener('blur',finish,{once:true});cell.addEventListener('keydown',event=>{if(event.key==='Enter'){event.preventDefault();cell.blur()}if(event.key==='Escape'){cell.textContent=before;cell.blur()}})}
-function sortBy(column){const direction=sortState.column===column?-sortState.direction:1;sortState={column,direction};rows.sort((a,b)=>{const x=a[column]??'',y=b[column]??'',nx=Number(x),ny=Number(y);const bothNumeric=x.trim()!==''&&y.trim()!==''&&Number.isFinite(nx)&&Number.isFinite(ny);return (bothNumeric?nx-ny:String(x).localeCompare(String(y),undefined,{numeric:true,sensitivity:'base'}))*direction});render()}
+function loadText(text,name){const parsed=parseDelimited(text.replace(/^\uFEFF/,''),detectDelimiter(text));if(!parsed.length){notify('This file appears to be empty.');return}headers=parsed.shift().map((h,i)=>h||'Column '+(i+1));rows=parsed.map(row=>headers.map((_,i)=>row[i]??''));history=[];dirty=false;fileName=name||'data.csv';sortState={column:-1,direction:1};searchInput.value='';$('fileStatus').textContent=fileName+' · '+rows.length.toLocaleString()+' rows';$('dropZone').hidden=true;dataArea.hidden=false;$('clearBtn').disabled=false;$('clearBtn').hidden=false;$('openBtn').hidden=false;render();notify('File ready to edit')}
+function render(){tableHead.replaceChildren();tableBody.replaceChildren();const headRow=document.createElement('tr');const numberHead=document.createElement('th');numberHead.textContent='#';numberHead.scope='col';headRow.append(numberHead);headers.forEach((name,index)=>{const th=document.createElement('th'),button=document.createElement('button');button.type='button';button.textContent=name+(sortState.column===index?(sortState.direction===1?' ↑':' ↓'):' ↕');button.addEventListener('click',()=>sortBy(index));th.scope='col';th.setAttribute('aria-sort',sortState.column===index?(sortState.direction===1?'ascending':'descending'):'none');th.append(button);headRow.append(th)});tableHead.append(headRow);const query=searchInput.value.trim().toLocaleLowerCase();const visible=rows.map((row,index)=>({row,index})).filter(item=>!query||item.row.some(v=>String(v).toLocaleLowerCase().includes(query)));if(!visible.length){const tr=document.createElement('tr'),td=document.createElement('td');td.colSpan=headers.length+1;td.className='table-empty';td.textContent='No matching rows found.';tr.append(td);tableBody.append(tr)}else visible.forEach(({row,index})=>{const tr=document.createElement('tr'),number=document.createElement('td');number.textContent=String(index+1);tr.append(number);row.forEach((value,column)=>{const td=document.createElement('td');td.textContent=value;td.title='Double-click or press Enter to edit';td.tabIndex=0;td.addEventListener('dblclick',()=>editCell(td,index,column));td.addEventListener('keydown',event=>{if(!td.isContentEditable&&(event.key==='Enter'||event.key==='F2')){event.preventDefault();editCell(td,index,column)}});tr.append(td)});tableBody.append(tr)});$('tableCount').textContent=rows.length.toLocaleString()+' rows · '+headers.length+' columns';$('visibleCount').textContent=visible.length.toLocaleString()+' rows shown';$('editStatus').textContent=dirty?'Unsaved changes · export to keep your edits':'Ready';$('undoBtn').disabled=!history.length}
+function editCell(cell,rowIndex,columnIndex){
+  if(cell.isContentEditable)return;
+  const before=rows[rowIndex][columnIndex];
+  let keyboardCommit=false;
+  cell.contentEditable='plaintext-only';cell.focus();
+  const onKey=event=>{
+    if(event.key==='Enter'){event.preventDefault();keyboardCommit=true;cell.blur()}
+    if(event.key==='Escape'){event.preventDefault();cell.textContent=before;cell.contentEditable='false';cell.removeEventListener('keydown',onKey);cell.removeEventListener('blur',finish);cell.focus()}
+  };
+  const finish=()=>{
+    cell.removeEventListener('keydown',onKey);
+    cell.contentEditable='false';
+    const after=cell.textContent;
+    if(after!==before){
+      history.push(rows.map(row=>row.slice()));rows[rowIndex][columnIndex]=after;dirty=true;
+      render();
+      if(keyboardCommit){const visible=Array.from(tableBody.rows).find(tr=>tr.cells[0]?.textContent===String(rowIndex+1));visible?.cells[columnIndex+1]?.focus()}
+      notify('Cell updated')
+    }
+  };
+  cell.addEventListener('blur',finish,{once:true});
+  cell.addEventListener('keydown',onKey);
+}
+function sortBy(column){const direction=sortState.column===column?-sortState.direction:1;sortState={column,direction};dirty=true;rows.sort((a,b)=>{const x=a[column]??'',y=b[column]??'',nx=Number(x),ny=Number(y);const bothNumeric=x.trim()!==''&&y.trim()!==''&&Number.isFinite(nx)&&Number.isFinite(ny);return (bothNumeric?nx-ny:String(x).localeCompare(String(y),undefined,{numeric:true,sensitivity:'base'}))*direction});render()}
 function csvEscape(value){const s=String(value??'');return /[",\r\n]/.test(s)?'"'+s.replace(/"/g,'""')+'"':s}
 function download(content,type,extension){const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download=(fileName.replace(/\.[^.]+$/,'')||'data')+'.'+extension;document.body.append(link);link.click();link.remove();URL.revokeObjectURL(url)}
-function exportCsv(){download([headers,...rows].map(row=>row.map(csvEscape).join(',')).join('\r\n'),'text/csv;charset=utf-8','csv');notify('CSV download started')}
-function exportJson(){const data=rows.map(row=>Object.fromEntries(headers.map((header,index)=>[header,row[index]??''])));download(JSON.stringify(data,null,2),'application/json;charset=utf-8','json');notify('JSON download started')}
-function clearFile(){headers=[];rows=[];history=[];fileInput.value='';searchInput.value='';dataArea.hidden=true;$('dropZone').hidden=false;$('fileStatus').textContent='No file selected';$('clearBtn').disabled=true;render()}
+function exportCsv(){download([headers,...rows].map(row=>row.map(csvEscape).join(',')).join('\r\n'),'text/csv;charset=utf-8','csv');dirty=false;render();notify('CSV download started')}
+function exportJson(){const data=rows.map(row=>Object.fromEntries(headers.map((header,index)=>[header,row[index]??''])));download(JSON.stringify(data,null,2),'application/json;charset=utf-8','json');dirty=false;render();notify('JSON download started')}
+function clearFile(){headers=[];rows=[];history=[];dirty=false;fileInput.value='';searchInput.value='';dataArea.hidden=true;$('dropZone').hidden=false;$('fileStatus').textContent='No file open';$('clearBtn').disabled=true;$('clearBtn').hidden=true;$('openBtn').hidden=true;render()}
 function handleFile(file){if(!file)return;if(!/\.(csv|tsv|txt)$/i.test(file.name)){notify('Please choose a CSV, TSV or TXT file.');return}const reader=new FileReader();reader.onload=()=>loadText(String(reader.result||''),file.name);reader.onerror=()=>notify('Could not read this file. Please try again.');reader.readAsText(file)}
 fileInput.addEventListener('change',event=>handleFile(event.target.files[0]));
-dropZone.addEventListener('click',event=>{if(event.target.tagName!=='LABEL')fileInput.click()});
-dropZone.addEventListener('keydown',event=>{if(event.key==='Enter'||event.key===' '){event.preventDefault();fileInput.click()}});
+for(const id of ['openBtn','browseBtn']) $(id).addEventListener('click',()=>{if(!dirty||confirm('You have unsaved edits. Open another file?')){fileInput.value='';fileInput.click()}});
 ['dragenter','dragover'].forEach(name=>dropZone.addEventListener(name,event=>{event.preventDefault();dropZone.classList.add('drag')}));
 ['dragleave','drop'].forEach(name=>dropZone.addEventListener(name,event=>{event.preventDefault();dropZone.classList.remove('drag')}));
 dropZone.addEventListener('drop',event=>handleFile(event.dataTransfer.files[0]));
 searchInput.addEventListener('input',render);
-$('clearBtn').addEventListener('click',clearFile);
+$('clearBtn').addEventListener('click',()=>{if(!dirty||confirm('Discard unsaved edits?')) clearFile()});
 $('exportCsvBtn').addEventListener('click',exportCsv);
 $('exportJsonBtn').addEventListener('click',exportJson);
-$('undoBtn').addEventListener('click',()=>{if(!history.length)return;rows=history.pop();render();notify('Last edit undone')});
-$('sampleBtn').addEventListener('click',()=>loadText('Name,Company,Status,Revenue\nOlivia Martin,Northstar,Active,12400\nNoah Williams,Brightline,Active,9800\nEmma Johnson,Evergreen,Pending,7600\nLiam Brown,Studio 24,Active,15300','sample-data.csv'));
-$('mobileMenu').addEventListener('click',()=>{const button=$('mobileMenu'),nav=$('mobileNav');if(!nav)return;nav.classList.toggle('open');button.setAttribute('aria-expanded',String(nav.classList.contains('open')))});
+$('undoBtn').addEventListener('click',()=>{if(!history.length)return;rows=history.pop();dirty=true;render();notify('Last edit undone')});
+$('sampleBtn').addEventListener('click',()=>{if(dirty&&!confirm('Discard unsaved edits and load the sample?'))return;loadText('Name,Company,Status,Revenue\nOlivia Martin,Northstar,Active,12400\nNoah Williams,Brightline,Active,9800\nEmma Johnson,Evergreen,Pending,7600\nLiam Brown,Studio 24,Active,15300','sample-data.csv')});
 })();
 </script>
 </body>
