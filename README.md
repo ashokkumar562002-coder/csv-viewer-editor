@@ -2,6 +2,8 @@
 
 A lightweight browser-based tool for opening and editing CSV, TSV and TXT files. No account, server upload, database or build step is required.
 
+Developed by [Ashok Sharma](https://ashoksharma.42web.io/), web developer. Visit the portfolio for more projects and contact details.
+
 ## Features
 - Open CSV, TSV and TXT files using the file picker or drag and drop
 - Detect common delimiters
